@@ -1,0 +1,128 @@
+{
+  "trained_at": "2026-12-01T10:07:46.371538+00:00",
+  "total_matches": 9580,
+  "training_rows": 9550,
+  "train_rows": 7640,
+  "test_rows": 1910,
+  "date_range": {
+    "start": "2021-08-14",
+    "end": "2026-12-05"
+  },
+  "best_win_model": "LogisticRegression",
+  "best_score_model": "RidgeRegression",
+  "win_benchmarks": {
+    "LogisticRegression": {
+      "log_loss": 0.9842,
+      "brier_score": 0.5853,
+      "accuracy": 0.5257
+    },
+    "RandomForestClassifier": {
+      "log_loss": 0.9891,
+      "brier_score": 0.5892,
+      "accuracy": 0.5319
+    },
+    "XGBClassifier": {
+      "log_loss": 0.9898,
+      "brier_score": 0.5896,
+      "accuracy": 0.5257
+    }
+  },
+  "score_benchmarks": {
+    "RidgeRegression": {
+      "home_mae": 0.977,
+      "away_mae": 0.8782,
+      "avg_mae": 0.9276,
+      "home_rmse": 1.2274,
+      "away_rmse": 1.1129,
+      "exact_score_rate": 0.1267
+    },
+    "RandomForestRegressor": {
+      "home_mae": 0.984,
+      "away_mae": 0.8812,
+      "avg_mae": 0.9326,
+      "home_rmse": 1.236,
+      "away_rmse": 1.1163,
+      "exact_score_rate": 0.1204
+    },
+    "PoissonHistGradientBoosting": {
+      "home_mae": 0.9896,
+      "away_mae": 0.8817,
+      "avg_mae": 0.9356,
+      "home_rmse": 1.2407,
+      "away_rmse": 1.1181,
+      "exact_score_rate": 0.1147
+    }
+  },
+  "feature_importances": {
+    "elo_diff": 0.198,
+    "season_ppg_diff": 0.0669,
+    "home_elo": 0.0466,
+    "away_shots_avg_8": 0.033,
+    "home_shots_avg_8": 0.0297,
+    "away_elo": 0.0297,
+    "home_sot_avg_8": 0.0282,
+    "home_season_ppg": 0.0257,
+    "h2h_draw_rate_8": 0.0245,
+    "home_gf_avg_8": 0.0239,
+    "h2h_meetings_count": 0.0239,
+    "h2h_avg_goal_diff_8": 0.0225,
+    "away_rest_days": 0.0223,
+    "away_sot_avg_8": 0.0222,
+    "away_season_ppg": 0.0221,
+    "home_venue_ppg_8": 0.0217,
+    "home_ga_avg_8": 0.0217,
+    "home_form_draws_8": 0.0216,
+    "away_form_ppg_8": 0.0216,
+    "form_ppg_diff_8": 0.0215,
+    "home_rest_days": 0.0214,
+    "away_venue_ppg_8": 0.0214,
+    "h2h_avg_total_goals_8": 0.0209,
+    "rest_days_diff": 0.0205,
+    "away_form_wins_8": 0.0203,
+    "away_form_losses_8": 0.0202,
+    "h2h_away_win_rate_8": 0.0194,
+    "home_form_ppg_8": 0.0193,
+    "h2h_home_win_rate_8": 0.0192,
+    "away_ga_avg_8": 0.0192,
+    "away_gf_avg_8": 0.0191,
+    "home_form_losses_8": 0.0185,
+    "away_form_draws_8": 0.0166,
+    "home_form_wins_8": 0.0164
+  },
+  "feature_columns": [
+    "home_elo",
+    "away_elo",
+    "elo_diff",
+    "home_form_wins_8",
+    "home_form_draws_8",
+    "home_form_losses_8",
+    "home_form_ppg_8",
+    "away_form_wins_8",
+    "away_form_draws_8",
+    "away_form_losses_8",
+    "away_form_ppg_8",
+    "form_ppg_diff_8",
+    "home_gf_avg_8",
+    "home_ga_avg_8",
+    "away_gf_avg_8",
+    "away_ga_avg_8",
+    "home_shots_avg_8",
+    "home_sot_avg_8",
+    "away_shots_avg_8",
+    "away_sot_avg_8",
+    "home_venue_ppg_8",
+    "away_venue_ppg_8",
+    "h2h_home_win_rate_8",
+    "h2h_draw_rate_8",
+    "h2h_away_win_rate_8",
+    "h2h_avg_goal_diff_8",
+    "h2h_avg_total_goals_8",
+    "h2h_meetings_count",
+    "home_rest_days",
+    "away_rest_days",
+    "rest_days_diff",
+    "home_season_ppg",
+    "away_season_ppg",
+    "season_ppg_diff"
+  ]
+}
