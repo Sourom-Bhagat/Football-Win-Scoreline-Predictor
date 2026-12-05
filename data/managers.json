@@ -1,0 +1,122 @@
+{
+  "AC Milan": {
+    "manager": "Rúben Amorim",
+    "start_date": "2026-06-01"
+  },
+  "Arsenal": {
+    "manager": "Mikel Arteta",
+    "start_date": "2019-12-22"
+  },
+  "AS Roma": {
+    "manager": "Gian Piero Gasperini",
+    "start_date": "2025-06-06"
+  },
+  "Atlético Madrid": {
+    "manager": "Diego Simeone",
+    "start_date": "2011-12-23"
+  },
+  "Bayern Munich": {
+    "manager": "Vincent Kompany",
+    "start_date": "2024-05-29"
+  },
+  "Borussia Dortmund": {
+    "manager": "Niko Kovač",
+    "start_date": "2025-02-02"
+  },
+  "Chelsea": {
+    "manager": "Xabi Alonso",
+    "start_date": "2026-07-01"
+  },
+  "FC Barcelona": {
+    "manager": "Hansi Flick",
+    "start_date": "2024-05-29"
+  },
+  "Inter Milan": {
+    "manager": "Cristian Chivu",
+    "start_date": "2025-06-09"
+  },
+  "Juventus": {
+    "manager": "Luciano Spalletti",
+    "start_date": "2026-06-01"
+  },
+  "Liverpool": {
+    "manager": "Andoni Iraola",
+    "start_date": "2026-06-04"
+  },
+  "Manchester City": {
+    "manager": "Enzo Maresca",
+    "start_date": "2026-06-29"
+  },
+  "Manchester United": {
+    "manager": "Mauricio Pochettino",
+    "start_date": "2026-11-18"
+  },
+  "Paris Saint-Germain": {
+    "manager": "Luis Enrique",
+    "start_date": "2023-07-05"
+  },
+  "Real Madrid": {
+    "manager": "José Mourinho",
+    "start_date": "2026-06-01"
+  },
+  "Tottenham Hotspur": {
+    "manager": "Roberto De Zerbi",
+    "start_date": "2026-03-31"
+  },
+  "Aston Villa": {
+    "manager": "Unai Emery",
+    "start_date": "2022-11-01"
+  },
+  "Leeds": {
+    "manager": "Daniel Farke",
+    "start_date": "2023-07-04"
+  },
+  "Sunderland": {
+    "manager": "Régis Le Bris",
+    "start_date": "2024-07-01"
+  },
+  "Brighton": {
+    "manager": "Fabian Hürzeler",
+    "start_date": "2024-07-02"
+  },
+  "Coventry": {
+    "manager": "Frank Lampard",
+    "start_date": "2024-11-28"
+  },
+  "Everton": {
+    "manager": "David Moyes",
+    "start_date": "2025-01-11"
+  },
+  "Hull": {
+    "manager": "Sergej Jakirović",
+    "start_date": "2025-06-11"
+  },
+  "Brentford": {
+    "manager": "Keith Andrews",
+    "start_date": "2025-06-27"
+  },
+  "Bournemouth": {
+    "manager": "Marco Rose",
+    "start_date": "2026-06-01"
+  },
+  "Ipswich": {
+    "manager": "Gary O'Neil",
+    "start_date": "2026-06-23"
+  },
+  "Nott'm Forest": {
+    "manager": "Oliver Glasner",
+    "start_date": "2026-07-06"
+  },
+  "Fulham": {
+    "manager": "Álvaro Arbeloa",
+    "start_date": "2026-07-07"
+  },
+  "Newcastle": {
+    "manager": "Matthias Jaissle",
+    "start_date": "2026-08-05"
+  },
+  "Crystal Palace": {
+    "manager": "Thomas Frank",
+    "start_date": "2026-11-16"
+  }
+}
